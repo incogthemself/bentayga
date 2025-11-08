@@ -1,0 +1,175 @@
+[
+  {
+    "id": "shadow-cargo-black",
+    "name": "SHADOW CARGO PANTS",
+    "price": 98,
+    "description": "Technical cargo pants with a contemporary cut. Multiple utility pockets, adjustable waist, and tapered leg for a modern streetwear aesthetic.",
+    "category": "pants",
+    "images": [
+      "Black_cargo_pants_streetwear_0f049cfe.png"
+    ],
+    "sizes": [
+      "28",
+      "30",
+      "32",
+      "34",
+      "36",
+      "38"
+    ],
+    "status": "coming-soon",
+    "visible": "false",
+    "details": {
+      "care": "Machine wash cold. Hang dry recommended. Iron on medium heat if needed.",
+      "sizing": "True to size with adjustable waist. Tapered fit. Model is 6'1\" wearing size 32.",
+      "features": [
+        "Water-Resistant Fabric",
+        "Multiple Cargo Pockets",
+        "Adjustable Waist",
+        "Tapered Leg",
+        "Reinforced Stitching"
+      ]
+    }
+  },
+  {
+    "id": "noir-hoodie-black",
+    "name": "3LEGANCE ZIPPED HOODIE",
+    "price": 49.99,
+    "description": "Premium heavyweight hoodie crafted from 100% organic cotton. Features our signature minimalist design with a relaxed fit. Limited production run.",
+    "category": "hoodies",
+    "images": [
+      "/uploads/1761773153034-370412738.png"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL",
+      "XXL"
+    ],
+    "status": "coming-soon",
+    "visible": "true",
+    "details": {
+      "care": "Machine wash cold, tumble dry low. Do not bleach. Iron on low heat if needed.",
+      "sizing": "Oversized fit. Size down for a more fitted look. Model is 6'1\" wearing size L.",
+      "features": [
+        "100% Organic Cotton",
+        "Heavyweight 450gsm",
+        "Ribbed Cuffs & Hem",
+        "Kangaroo Pocket",
+        "Limited Edition"
+      ]
+    }
+  },
+  {
+    "id": "cosmos-tee-white",
+    "name": "3LEGANCE TEE",
+    "price": 45,
+    "description": "Limited edition white colorway of our signature oversized tee. Features cosmic-inspired graphic on the back.",
+    "category": "t-shirts",
+    "images": [
+      "/uploads/1761773186465-984289330.png"
+    ],
+    "sizes": [
+      "M",
+      "L",
+      "XL"
+    ],
+    "status": "coming-soon",
+    "visible": "true",
+    "details": {
+      "care": "Machine wash cold with like colors. Do not iron on print.",
+      "sizing": "Oversized fit. Model is 6'1\" wearing size M.",
+      "features": [
+        "Premium Cotton",
+        "Oversized Cut",
+        "Limited Edition",
+        "Back Graphic"
+      ]
+    }
+  },
+  {
+    "id": "abyss-hoodie-charcoal",
+    "name": "ABYSS HOODIE — CHARCOAL",
+    "price": 89,
+    "description": "The same premium heavyweight hoodie in a unique charcoal colorway. Subtle tone-on-tone embroidery adds depth to this essential piece.",
+    "category": "hoodies",
+    "images": [
+      "Black_streetwear_hoodie_product_bc6b55ef.png"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "status": "coming-soon",
+    "visible": "false",
+    "details": {
+      "care": "Machine wash cold, tumble dry low. Do not bleach.",
+      "sizing": "Oversized fit. Size down for a more fitted look.",
+      "features": [
+        "100% Organic Cotton",
+        "Heavyweight 450gsm",
+        "Tone-on-Tone Embroidery",
+        "Kangaroo Pocket"
+      ]
+    }
+  },
+  {
+    "id": "void-tee-black",
+    "name": "VOID OVERSIZED TEE",
+    "price": 45,
+    "description": "Minimalist oversized t-shirt in premium jersey cotton. Features subtle graphic detailing and dropped shoulders for a contemporary silhouette.",
+    "category": "t-shirts",
+    "images": [
+      "Black_oversized_t-shirt_product_90179c02.png"
+    ],
+    "sizes": [
+      "S",
+      "M",
+      "L",
+      "XL"
+    ],
+    "status": "coming-soon",
+    "visible": "false",
+    "details": {
+      "care": "Machine wash cold with like colors. Tumble dry low. Do not iron directly on print.",
+      "sizing": "Oversized fit. Dropped shoulders and extended length. Model is 6'1\" wearing size M.",
+      "features": [
+        "Premium Jersey Cotton",
+        "Oversized Cut",
+        "Ribbed Crew Neck",
+        "Minimal Branding",
+        "Pre-Shrunk"
+      ]
+    }
+  },
+  {
+    "id": "stellar-chain",
+    "name": "STELLAR CHAIN NECKLACE",
+    "price": 65,
+    "description": "Minimalist sterling silver chain necklace. Subtle yet striking, perfect for layering or wearing solo. Handcrafted with precision.",
+    "category": "jewelry",
+    "images": [
+      "Silver_chain_necklace_jewelry_60d1f1ff.png"
+    ],
+    "sizes": [
+      "18\"",
+      "20\"",
+      "22\""
+    ],
+    "status": "coming-soon",
+    "visible": "false",
+    "details": {
+      "care": "Clean with soft cloth. Avoid contact with water and chemicals. Store in provided pouch when not wearing.",
+      "sizing": "Available in three lengths: 18\", 20\", and 22\". Lobster clasp closure.",
+      "features": [
+        "Sterling Silver 925",
+        "Handcrafted",
+        "Adjustable Length",
+        "Comes with Pouch",
+        "Lifetime Warranty"
+      ]
+    }
+  }
+]
